@@ -588,56 +588,51 @@ collection_blocks:
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-68.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-57.jpg
     width: '40'
     margin_y: '100'
     margin_left: '25'
     margin_right: '0'
     align_y:
     color: '#dbdfdc'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-69.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-62.jpg
     width: '50'
     margin_y: '100'
     margin_left: '40'
     margin_right: '0'
     align_y:
     color: '#f5e7ce'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-70.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-60.jpg
     width: '25'
     margin_y: '500'
     margin_left: '30'
     margin_right: '0'
     align_y:
     color: '#5f5547'
-    caption: ''
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-71.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-61.jpg
     width: '33'
     margin_y: '100'
     margin_left: '0'
     margin_right: '5'
     align_y:
     color: '#ebe6dc'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-72.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-63.jpg
     width: '60'
     margin_y: '100'
     margin_left: '20'
     margin_right: '0'
     align_y:
     color: '#14212f'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-row-end
