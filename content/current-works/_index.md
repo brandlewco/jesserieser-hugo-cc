@@ -189,7 +189,7 @@ content_blocks:
     title:
     meta: 'The New York Times: This is How America Rebuilds'
     attached_collection: collections/nyttsmc-copy.md
-    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-3.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-1.jpg
     width: '35'
     margin_y: '100'
     margin_left: '10'
