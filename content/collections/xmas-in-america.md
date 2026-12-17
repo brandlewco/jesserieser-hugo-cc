@@ -374,129 +374,109 @@ collection_blocks:
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-42.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-36.jpg
     width: '45'
     margin_y: '100'
     margin_left: '40'
     margin_right: '0'
     align_y:
     color: '#ddd9dd'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-43.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-37.jpg
     width: '30'
     margin_y: '600'
     margin_left: '20'
     margin_right: '0'
     align_y:
     color: '#edf1e9'
-    caption: ''
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-44.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-52.jpg
     width: '40'
     margin_y: '100'
     margin_left: '0'
     margin_right: '5'
     align_y:
     color: '#e6eeec'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-45.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-38.jpg
     width: '50'
     margin_y: '100'
     margin_left: '35'
     margin_right: '0'
     align_y:
     color: '#c22b2c'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-46.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-39.jpg
     width: '50'
     margin_y: '100'
     margin_left: '5'
     margin_right: '0'
     align_y:
     color: '#f4e8dd'
-    caption: ''
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-47.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-40.jpg
     width: '33'
     margin_y: '700'
     margin_left: '0'
     margin_right: '5'
     align_y:
     color: '#120c05'
-    caption: ''
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-48.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-41.jpg
     width: '45'
     margin_y: '100'
     margin_left: '35'
     margin_right: '0'
     align_y:
     color: '#a4bcca'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-49.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-43.jpg
     width: '40'
     margin_y: '100'
     margin_left: '5'
     margin_right: '0'
     align_y:
     color: '#ebe6dc'
-    caption: ''
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-50.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-42.jpg
     width: '45'
     margin_y: '450'
     margin_left: '0'
     margin_right: '5'
     align_y:
     color: '#eedee1'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-51.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-45.jpg
     width: '50'
     margin_y: '100'
     margin_left: '15'
     margin_right: '0'
     align_y:
     color: '#000000'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-52.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-44.jpg
     width: '40'
     margin_y: '450'
     margin_left: '5'
     margin_right: '0'
     align_y:
     color: '#885872'
-    caption: ''
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/202512_xmas-redo-53.jpg
-    width: '33'
-    margin_y: '100'
-    margin_left: '0'
-    margin_right: '15'
-    align_y:
-    color: '#b3bda5'
-    caption: ''
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
