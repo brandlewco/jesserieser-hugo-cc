@@ -6,8 +6,8 @@ seo:
   meta_title: Photographer Jesse Rieser photographs  the TSMC Factory and the
     Taiwanese families who've immigrated to Phoenix.
 title: The New York Times
-collection_meta: 'The Factory '
-collection_meta_2: in Phoenix That Could Save American Manufacturing
+collection_meta: 'The Factory in Phoenix '
+collection_meta_2: That Could Save American Manufacturing
 collection_description: As TSMC builds the world's most advanced chips in the
   Phoenix desert, the Taiwanese families who came with it are rebuilding
   American manufacturing, and its future depends on whether America lets them
@@ -317,12 +317,12 @@ date: 2023-04-12T16:05:37Z
 theme_color: '#edfdc5'
 theme_color_all_works: '#ffe05a'
 logo: https://d1sf55qlb7p6hz.cloudfront.net/logo-adidas-8.png
-cover_image: https://d1sf55qlb7p6hz.cloudfront.net/202501_4x3-index-covers-62.jpg
+cover_image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-2.jpg
 collection_preview:
-  - https://d1sf55qlb7p6hz.cloudfront.net/202501_4x3-index-covers-62.jpg
-  - https://d1sf55qlb7p6hz.cloudfront.net/202501_4x3-index-covers-63.jpg
-  - https://d1sf55qlb7p6hz.cloudfront.net/202501_4x3-index-covers-64.jpg
-  - https://d1sf55qlb7p6hz.cloudfront.net/202501_4x3-index-covers-65.jpg
+  - https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-3.jpg
+  - https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-2.jpg
+  - https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-1.jpg
+  - https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-9.jpg
 collection_preview_vimeo_enabled: false
 collection_preview_vimeo: ''
 collection_content: >-
