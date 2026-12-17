@@ -8,6 +8,7 @@ navigation_theme: black
 collection_sorter:
   - collections/vanishing-folklore-2.md
   - collections/retail.md
+  - collections/nyttsmc-copy.md
   - collections/switchyard-copy.md
   - collections/switchyard.md
   - collections/guns-pizza.md
