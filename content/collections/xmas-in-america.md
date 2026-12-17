@@ -237,18 +237,18 @@ collection_blocks:
     row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-24.jpg
-    width: '50'
-    margin_y: '100'
-    margin_left: '10'
+    width: '40'
+    margin_y: '300'
+    margin_left: '20'
     margin_right: '0'
     align_y:
     color: '#e5d4cb'
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-25.jpg
-    width: '30'
-    margin_y: '700'
+    width: '25'
+    margin_y: '100'
     margin_left: '0'
-    margin_right: '5'
+    margin_right: '10'
     align_y:
     color: '#d8c9d8'
   - _bookshop_name: collections/media-row
@@ -356,28 +356,28 @@ collection_blocks:
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-34.jpg
     width: '50'
-    margin_y: '100'
+    margin_y: '450'
     margin_left: '5'
     margin_right: '0'
     align_y:
     color: '#f2ece9'
-  - _bookshop_name: collections/media-row
-    row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-35.jpg
-    width: '45'
+    width: '35'
     margin_y: '100'
-    margin_left: '20'
-    margin_right: '0'
+    margin_left: '0'
+    margin_right: '5'
     align_y:
     color: '#f8eee5'
+  - _bookshop_name: collections/media-row
+    row_alignment: between
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-36.jpg
     width: '45'
     margin_y: '100'
-    margin_left: '40'
+    margin_left: '30'
     margin_right: '0'
     align_y:
     color: '#ddd9dd'
@@ -461,22 +461,22 @@ collection_blocks:
     row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-45.jpg
-    width: '50'
-    margin_y: '100'
+    width: '40'
+    margin_y: '400'
     margin_left: '15'
     margin_right: '0'
     align_y:
     color: '#000000'
-  - _bookshop_name: collections/media-row
-    row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-44.jpg
-    width: '40'
-    margin_y: '450'
-    margin_left: '5'
-    margin_right: '0'
+    width: '30'
+    margin_y: '100'
+    margin_left: '0'
+    margin_right: '10'
     align_y:
     color: '#885872'
+  - _bookshop_name: collections/media-row
+    row_alignment: between
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
@@ -569,58 +569,58 @@ collection_blocks:
     row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-58.jpg
-    width: '45'
+    width: '40'
     margin_y: '100'
-    margin_left: '30'
+    margin_left: '0'
     margin_right: '0'
     align_y:
     color: '#261819'
-  - _bookshop_name: collections/media-row
-    row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-59.jpg
-    width: '50'
-    margin_y: '400'
+    width: '40'
+    margin_y: '600'
     margin_left: '0'
-    margin_right: '5'
+    margin_right: '15'
     align_y:
     color: '#574139'
   - _bookshop_name: collections/media-row
     row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-57.jpg
-    width: '40'
-    margin_y: '100'
-    margin_left: '25'
-    margin_right: '0'
-    align_y:
-    color: '#dbdfdc'
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-57.jpg
+    width: '30'
+    margin_y: '600'
+    margin_left: '20'
+    margin_right: '0'
+    align_y:
+    color: '#dbdfdc'
+  - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-62.jpg
-    width: '50'
+    width: '45'
     margin_y: '100'
-    margin_left: '40'
+    margin_left: '0'
     margin_right: '0'
     align_y:
     color: '#f5e7ce'
   - _bookshop_name: collections/media-row
     row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-60.jpg
     width: '25'
-    margin_y: '500'
-    margin_left: '30'
+    margin_y: '100'
+    margin_left: '5'
     margin_right: '0'
     align_y:
     color: '#5f5547'
   - _bookshop_name: collections/media-element
     image: https://d1sf55qlb7p6hz.cloudfront.net/xmas_2026-61.jpg
     width: '33'
-    margin_y: '100'
+    margin_y: '350'
     margin_left: '0'
-    margin_right: '5'
+    margin_right: '35'
     align_y:
     color: '#ebe6dc'
   - _bookshop_name: collections/media-row
