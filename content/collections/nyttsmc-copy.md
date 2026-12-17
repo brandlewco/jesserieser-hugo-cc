@@ -5,7 +5,7 @@ seo:
     Factory and the Taiwanese families who've immigrated to Phoenix.
   meta_title: Photographer Jesse Rieser photographs  the TSMC Factory and the
     Taiwanese families who've immigrated to Phoenix.
-title: 'The New York '
+title: The New York Times
 collection_meta: 'The Factory '
 collection_meta_2: in Phoenix That Could Save American Manufacturing
 collection_description: As TSMC builds the world's most advanced chips in the
@@ -18,300 +18,288 @@ collection_blocks:
   - _bookshop_name: collections/media-row-start
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-1.jpg
-    width: '66'
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-1.jpg
+    width: '60'
     margin_y: '100'
     margin_left: '20'
     margin_right: ''
     align_y: ''
     color: '#dce3f3'
-    caption: ''
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-20.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-2.jpg
     width: '50'
-    margin_y: '100'
-    margin_left: '10'
+    margin_y: '350'
+    margin_left: '5'
     margin_right: '0'
     align_y: ''
     color: '#f0f3d4'
-    caption: ''
     align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-3.jpg
-    width: '33'
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-3.jpg
+    width: '35'
     margin_y: '100'
-    margin_left: '45'
-    margin_right: '0'
+    margin_left: '0'
+    margin_right: '5'
     align_y: ''
     color: '#efcab3'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-4.jpg
-    width: '33'
-    margin_y: '100'
-    margin_left: '30'
-    margin_right: '0'
-    align_y: ''
-    color: '#f8ebcc'
-    caption: ''
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-6.jpg
-    width: '33'
-    margin_y: '100'
-    margin_left: '5'
-    margin_right: '0'
-    align_y: ''
-    color: '#f4dfe7'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-7.jpg
-    width: '55'
-    margin_y: '700'
-    margin_left: '0'
-    margin_right: ''
-    align_y: ''
-    color: '#f3e1d4'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-8.jpg
-    width: '40'
-    margin_y: '400'
-    margin_left: '25'
-    margin_right: '0'
-    align_y: ''
-    color: '#d5f4f6'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-9.jpg
-    width: '20'
-    margin_y: '100'
-    margin_left: '0'
-    margin_right: '10'
-    align_y: ''
-    color: '#f9d1bc'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/b2-assignents-4.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-4.jpg
     width: '30'
     margin_y: '100'
     margin_left: '10'
     margin_right: '0'
     align_y: ''
-    color: '#fbc1a2'
-    caption: ''
+    color: '#f8ebcc'
     align_x: start
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-10.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-5.jpg
     width: '45'
-    margin_y: '350'
+    margin_y: '600'
     margin_left: '0'
     margin_right: '10'
     align_y: ''
-    color: '#cce3fa'
-    caption: ''
+    color: '#f4dfe7'
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-12.jpg
-    width: '60'
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-6.jpg
+    width: '55'
     margin_y: '100'
     margin_left: '25'
     margin_right: ''
     align_y: ''
-    color: '#f1e3cf'
-    caption: ''
+    color: '#f3e1d4'
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomads_recolor-07-6.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-8.jpg
     width: '50'
     margin_y: '100'
     margin_left: '5'
     margin_right: '0'
     align_y: ''
-    color: '#eadef4'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-14.jpg
-    width: '33'
-    margin_y: '100'
-    margin_left: '10'
-    margin_right: ''
-    align_y: ''
-    color: '#efe5dd'
-    caption: ''
+    color: '#f9d1bc'
     align_x: start
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-15.jpg
-    width: '33'
-    margin_y: '400'
-    margin_left: '0'
-    margin_right: '15'
-    align_y: start
-    color: '#c6e2d4'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-16.jpg
-    width: '25'
-    margin_y: '100'
-    margin_left: '30'
-    margin_right: ''
-    align_y: ''
-    color: '#d8d7e3'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-17.jpg
-    width: '33'
-    margin_y: '400'
-    margin_left: '0'
-    margin_right: '5'
-    align_y: ''
-    color: '#cce1f3'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-19.jpg
-    width: '33'
-    margin_y: '100'
-    margin_left: '45'
-    margin_right: '0'
-    align_y: ''
-    color: '#daf0d5'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-18.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-9.jpg
     width: '40'
-    margin_y: '100'
-    margin_left: '25'
+    margin_y: '500'
+    margin_left: '0'
     margin_right: '0'
     align_y: ''
     color: '#fbc1a2'
-    caption: ''
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomads_recolor-07-7.jpg
-    width: '30'
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-10.jpg
+    width: '50'
     margin_y: '100'
-    margin_left: '55'
+    margin_left: '35'
     margin_right: '0'
     align_y: ''
-    color: '#f6f1d0'
-    caption: ''
+    color: '#cce3fa'
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
-  - _bookshop_name: collections/media-row
-    row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-22.jpg
-    width: '55'
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-7.jpg
+    width: '40'
     margin_y: '100'
     margin_left: '20'
     margin_right: '0'
     align_y: ''
-    color: '#ffebda'
-    caption: ''
+    color: '#d5f4f6'
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-23.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-11.jpg
+    width: '30'
+    margin_y: '100'
+    margin_left: '5'
+    margin_right: ''
+    align_y: ''
+    color: '#f1e3cf'
+    align_x: start
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-12.jpg
+    width: '45'
+    margin_y: '600'
+    margin_left: '5'
+    margin_right: '15'
+    align_y: ''
+    color: '#eadef4'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-13.jpg
+    width: '40'
+    margin_y: '500'
+    margin_left: '25'
+    margin_right: ''
+    align_y: ''
+    color: '#efe5dd'
+    align_x: start
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-14.jpg
     width: '25'
+    margin_y: '100'
+    margin_left: '0'
+    margin_right: '5'
+    align_y: start
+    color: '#c6e2d4'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-15.jpg
+    width: '35'
+    margin_y: '100'
+    margin_left: '10'
+    margin_right: ''
+    align_y: ''
+    color: '#d8d7e3'
+    align_x: start
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-16.jpg
+    width: '50'
+    margin_y: '700'
+    margin_left: '0'
+    margin_right: '0'
+    align_y: ''
+    color: '#cce1f3'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-17.jpg
+    width: '35'
+    margin_y: '100'
+    margin_left: '35'
+    margin_right: '0'
+    align_y: start
+    color: '#daf0d5'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-18.jpg
+    width: '55'
+    margin_y: '100'
+    margin_left: '5'
+    margin_right: '0'
+    align_y: ''
+    color: '#fbc1a2'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-19.jpg
+    width: '30'
+    margin_y: '100'
+    margin_left: '15'
+    margin_right: '0'
+    align_y: ''
+    color: '#f6f1d0'
+    align_x: start
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-20.jpg
+    width: '20'
+    margin_y: '200'
+    margin_left: '0'
+    margin_right: '30'
+    align_y: ''
+    color: '#ffebda'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-21.jpg
+    width: '35'
+    margin_y: '100'
+    margin_left: '20'
+    margin_right: '0'
+    align_y: ''
+    color: '#ede5de'
+    align_x: start
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-22.jpg
+    width: '40'
+    margin_y: '400'
+    margin_left: '0'
+    margin_right: '0'
+    align_y: ''
+    color: '#cce1f3'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-23.jpg
+    width: '25'
+    margin_y: '150'
+    margin_left: '15'
+    margin_right: ''
+    align_y: ''
+    color: '#d8f3d8'
+    align_x: start
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-24.jpg
+    width: '30'
+    margin_y: '100'
+    margin_left: '0'
+    margin_right: '25'
+    align_y: ''
+    color: '#fbc1a2'
+    align_x: start
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-row
+    row_alignment: between
+  - _bookshop_name: collections/media-element
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-25.jpg
+    width: '60'
     margin_y: '100'
     margin_left: '30'
     margin_right: '0'
     align_y: ''
-    color: '#ede5de'
-    caption: ''
+    color: '#eddaf0'
     align_x: start
   - _bookshop_name: collections/media-row
     row_alignment: between
   - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-24.jpg
-    width: '45'
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-26.jpg
+    width: '33'
     margin_y: '100'
     margin_left: '40'
     margin_right: ''
     align_y: ''
-    color: '#cce1f3'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-25.jpg
-    width: '45'
-    margin_y: '300'
-    margin_left: '10'
-    margin_right: ''
-    align_y: ''
     color: '#d8f3d8'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-26.jpg
-    width: '33'
-    margin_y: '100'
-    margin_left: '0'
-    margin_right: '5'
-    align_y: ''
-    color: '#fbc1a2'
-    caption: ''
-    align_x: start
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-row
-    row_alignment: between
-  - _bookshop_name: collections/media-element
-    image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-27.jpg
-    width: '60'
-    margin_y: '100'
-    margin_left: '20'
-    margin_right: '0'
-    align_y: ''
-    color: '#eddaf0'
-    caption: ''
     align_x: start
   - _bookshop_name: collections/media-row-end
 collection_cover: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_covers-1.jpg
@@ -324,6 +312,7 @@ collection_category:
   - Reportage
   - Portraits
   - Environments
+  - Workplace
 date: 2023-04-12T16:05:37Z
 theme_color: '#edfdc5'
 theme_color_all_works: '#ffe05a'
@@ -369,7 +358,7 @@ collection_overview: false
 collection_grid: false
 collection_dark: false
 collection_hidden: false
-hide_footer: false
+hide_footer: true
 navigation_theme: white
 px_extra: true
 row_alignment: between
