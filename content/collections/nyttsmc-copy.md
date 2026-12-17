@@ -285,7 +285,7 @@ collection_blocks:
     image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-25.jpg
     width: '60'
     margin_y: '100'
-    margin_left: '30'
+    margin_left: '25'
     margin_right: '0'
     align_y: ''
     color: '#eddaf0'
@@ -296,7 +296,7 @@ collection_blocks:
     image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc-26.jpg
     width: '33'
     margin_y: '100'
-    margin_left: '40'
+    margin_left: '35'
     margin_right: ''
     align_y: ''
     color: '#d8f3d8'
