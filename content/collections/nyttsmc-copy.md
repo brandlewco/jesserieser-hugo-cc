@@ -13,7 +13,7 @@ collection_description: As TSMC builds the world's most advanced chips in the
   American manufacturing, and its future depends on whether America lets them
   stay.
 collection_description_alignment: center
-slug: tsmc
+slug: nytop-tsmc
 collection_blocks:
   - _bookshop_name: collections/media-row-start
     row_alignment: between
