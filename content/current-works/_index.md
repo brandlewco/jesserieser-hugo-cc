@@ -2,19 +2,17 @@
 title: Selected Works
 collection_meta: Recent News
 collection_meta_2:
-feature_description: >-
-  Here you will find handpicked photographic art works, client commissions, and
-  recent news. For additional projects and archive head over to [all
-  works.](https://jesserieser.com/collections/)
-collection_description:
+feature_description: Here you will find handpicked photographic art works,
+  client commissions, and recent news. For additional projects and archive head
+  over to [all works.](https://jesserieser.com/collections/)
 text_alignment: center
 slug: current-works
 seo:
   meta_title: Selected Works of Los Angeles Photographer Jesse Rieser
-  meta_description: >-
-    Los Angeles and Phoenix Commercial, Editorial, and Fine Art Photographer &
-    Director specializing in portraiture, reportage, sport and conceptual
-    photography and video. Located in the West Coast and Southwestern USA.
+  meta_description: Los Angeles and Phoenix Commercial, Editorial, and Fine Art
+    Photographer & Director specializing in portraiture, reportage, sport and
+    conceptual photography and video. Located in the West Coast and Southwestern
+    USA.
 content_blocks:
   - _bookshop_name: home/media-row-start
     row_alignment: between
@@ -58,6 +56,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#f3dada'
+    news_category: ''
     meta: Exhibitions
     attached: true
   - _bookshop_name: home/media-feature
@@ -121,6 +120,7 @@ content_blocks:
     margin_right: '10'
     meta_align: right
     theme_color: '#ebfad8'
+    news_category: ''
     meta: Exhibition
     attached: true
   - _bookshop_name: home/media-row
@@ -128,9 +128,8 @@ content_blocks:
   - _bookshop_name: home/media-motion
     vimeo_id: 1087456157
     caption: caption
-    meta: >-
-      The New York Times: U.S. Ramps Up Hunt for Uranium to End Reliance on
-      Russia
+    meta: 'The New York Times: U.S. Ramps Up Hunt for Uranium to End Reliance on
+      Russia'
     meta_align: center
     attached_collection: collections/switchyard-copy.md
     color: '#000000'
@@ -145,9 +144,8 @@ content_blocks:
     row_alignment: between
   - _bookshop_name: home/modal-blog
     title: 'AP 42: American Photography Annual 2026'
-    caption: >-
-      *Golf Digest: "Best Little Golf Towns" & The New York Times: "ICE
-      Detention Centers are Meant to Break You"*
+    caption: '*Golf Digest: "Best Little Golf Towns" & The New York Times: "ICE
+      Detention Centers are Meant to Break You"*'
     attached_blog: posts/ap-42.md
     blog_block_cover:
     vimeo_block_cover: 1186738143
@@ -161,6 +159,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#d8f1ae'
+    news_category: ''
     meta: Awards
   - _bookshop_name: home/media-feature
     title:
@@ -188,13 +187,34 @@ content_blocks:
     row_alignment: between
   - _bookshop_name: home/media-feature
     title:
+    meta: 'The New York Times: This is How America Rebuilds'
+    attached_collection: collections/nyttsmc-copy.md
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-2.jpg
+    width: '35'
+    margin_y: '100'
+    margin_left: '10'
+    margin_right: '0'
+    align_y: start
+    color: '#faf2ea'
+    title_margin_y: '5'
+    title_margin_left: '-30'
+    title_margin_right: '0'
+    text_size: 6xl
+    text_color: '#9edfbc'
+    line_height: normal
+    text_alignment: left
+    text_tracking: normal
+    font_weight: bold
+    meta_align: left
+  - _bookshop_name: home/media-feature
+    title:
     meta: Guns & Pizza. Personal
     attached_collection: collections/guns-pizza.md
     image: https://d1sf55qlb7p6hz.cloudfront.net/202608_gunspizza-11.jpg
     width: '35'
     margin_y: '100'
-    margin_left: '50'
-    margin_right: '0'
+    margin_left: '0'
+    margin_right: '10'
     align_y: start
     color: '#faf2ea'
     caption: ''
@@ -212,8 +232,7 @@ content_blocks:
     row_alignment: between
   - _bookshop_name: home/modal-blog
     title: TE Deseamos Suerte
-    caption: >-
-      American Hypnosis, Happy Birthday, Jesus and Guns and Pizza featured in
+    caption: American Hypnosis, Happy Birthday, Jesus and Guns and Pizza featured in
       Sepp Magazine’s World Cup Issue
     attached_blog: posts/ap-40-american-photography-annual-copy.md
     blog_block_cover: https://d1sf55qlb7p6hz.cloudfront.net/sepp_cover.jpg
@@ -228,6 +247,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#ffead2'
+    news_category: ''
     meta: Press
     attached: true
   - _bookshop_name: home/media-feature
@@ -281,9 +301,8 @@ content_blocks:
     row_alignment: between
   - _bookshop_name: home/modal-blog
     title: Grand Prix Pictet
-    caption: >-
-      "The Changing Landscape of American Retail" Announced As An Official
-      Nominee
+    caption: '"The Changing Landscape of American Retail" Announced As An Official
+      Nominee'
     attached_blog: posts/grand-prix-pictet.md
     blog_block_cover: https://d1sf55qlb7p6hz.cloudfront.net/prix_cover.jpg
     block_aspect_ratio: 4x3
@@ -296,6 +315,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#ffe4cc'
+    news_category: ''
     meta: Awards
     attached: true
   - _bookshop_name: home/media-feature
@@ -326,8 +346,7 @@ content_blocks:
     title: 2026 George Polk Award
     caption: The True Cost of Data Centers
     attached_blog: posts/george-polk-award.md
-    blog_block_cover: >-
-      https://d1sf55qlb7p6hz.cloudfront.net/20260218-174017-bd1-George_Polk_Awards.jpg
+    blog_block_cover: https://d1sf55qlb7p6hz.cloudfront.net/20260218-174017-bd1-George_Polk_Awards.jpg
     block_aspect_ratio: 3x4
     text_size: base
     color: '#ffffff'
@@ -338,6 +357,7 @@ content_blocks:
     margin_right: '0'
     meta_align: right
     theme_color: '#fffbd2'
+    news_category: ''
     meta: Awards
     attached: true
   - _bookshop_name: home/media-feature
@@ -378,6 +398,7 @@ content_blocks:
     margin_right: '5'
     meta_align: right
     theme_color: '#d2fdff'
+    news_category: ''
     meta: Awards
     attached: true
   - _bookshop_name: home/media-row
@@ -385,7 +406,7 @@ content_blocks:
   - _bookshop_name: home/media-motion
     vimeo_id: 1137957648
     caption: caption
-    meta: 'Southern Living: The South''s Greatest Natural Wonder'
+    meta: "Southern Living: The South's Greatest Natural Wonder"
     meta_align: left
     attached_collection: collections/southern-living.md
     color: '#000000'
@@ -398,7 +419,7 @@ content_blocks:
     margin_right: '0'
   - _bookshop_name: home/media-feature
     title:
-    meta: 'Outdoor Life: A Son''s First Solo Hunt'
+    meta: "Outdoor Life: A Son's First Solo Hunt"
     attached_collection: collections/outdoor-life.md
     image: https://d1sf55qlb7p6hz.cloudfront.net/solo-hunt-14.jpg
     width: '25'
@@ -435,6 +456,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#ff5252'
+    news_category: ''
     meta: meta
   - _bookshop_name: home/media-feature
     title:
@@ -522,7 +544,7 @@ content_blocks:
     meta_align: right
   - _bookshop_name: home/modal-blog
     title: 'AP 40: American Photography Annual '
-    caption: 'Outdoor Life: A Son''s First Solo Hunt'
+    caption: "Outdoor Life: A Son's First Solo Hunt"
     attached_blog: posts/ap-40-american-photography-annual.md
     blog_block_cover: https://d1sf55qlb7p6hz.cloudfront.net/ap-40_water-mark_01.jpg
     block_aspect_ratio: 3x4
@@ -535,6 +557,7 @@ content_blocks:
     margin_right: '5'
     meta_align: left
     theme_color: '#d2fdff'
+    news_category: ''
     meta: Awards
     attached: true
   - _bookshop_name: home/media-row
@@ -576,6 +599,7 @@ content_blocks:
     margin_right: '10'
     meta_align: left
     theme_color: '#d2fdff'
+    news_category: ''
     meta: Awards
     attached: true
   - _bookshop_name: home/media-row
@@ -599,6 +623,7 @@ content_blocks:
     margin_right: '0'
     meta_align: right
     theme_color: '#c8b3eb'
+    news_category: ''
     meta: meta
   - _bookshop_name: home/media-row
     row_alignment: between
@@ -618,10 +643,11 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#b9f1a8'
+    news_category: ''
     meta: meta
   - _bookshop_name: home/media-feature
     title:
-    meta: 'Barron''s: Beyond the Drought '
+    meta: "Barron's: Beyond the Drought "
     attached_collection: collections/barrons-lake-mead-drought.md
     image: https://d1sf55qlb7p6hz.cloudfront.net/mead_recolor-07-4.jpg
     width: '45'
@@ -643,7 +669,7 @@ content_blocks:
     meta_align: center
   - _bookshop_name: home/media-feature
     title:
-    meta: 'Bloomberg: America''s New Climate Nomads '
+    meta: "Bloomberg: America's New Climate Nomads "
     attached_collection: collections/bloomberg-nomads.md
     image: https://d1sf55qlb7p6hz.cloudfront.net/nomad_recolor-18.jpg
     width: '25'
@@ -680,6 +706,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#e8dcee'
+    news_category: ''
     meta: meta
     align_x: start
     image:
@@ -710,7 +737,7 @@ content_blocks:
     row_alignment: between
   - _bookshop_name: home/modal-blog
     title: 'AP 39: American Photography Annual '
-    caption: 'Barron''s: Beyond The Drought'
+    caption: "Barron's: Beyond The Drought"
     attached_blog: posts/ap-39-american-photography-annual.md
     blog_block_cover: https://d1sf55qlb7p6hz.cloudfront.net/ap39Book-1.jpg
     block_aspect_ratio: 4x5
@@ -723,6 +750,7 @@ content_blocks:
     margin_right: '0'
     meta_align: right
     theme_color: '#ffd2d2'
+    news_category: ''
     meta: Awards
     attached: true
   - _bookshop_name: home/modal-blog
@@ -740,6 +768,7 @@ content_blocks:
     margin_right: '0'
     meta_align: right
     theme_color: '#d9f8f4'
+    news_category: ''
     meta: meta
     blog_header: https://d1sf55qlb7p6hz.cloudfront.net/stargeezers-1.jpg
   - _bookshop_name: home/media-feature
@@ -782,6 +811,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#f6e7d1'
+    news_category: ''
     meta: meta
   - _bookshop_name: home/media-feature
     title:
@@ -845,6 +875,7 @@ content_blocks:
     margin_right: '15'
     meta_align: left
     theme_color: '#c22b30'
+    news_category: ''
   - _bookshop_name: home/media-row
     row_alignment: between
   - _bookshop_name: home/media-row
@@ -887,6 +918,7 @@ content_blocks:
     margin_right: '20'
     meta_align: left
     theme_color:
+    news_category: ''
   - _bookshop_name: home/media-row
     row_alignment: between
   - _bookshop_name: home/modal-blog
@@ -904,6 +936,7 @@ content_blocks:
     margin_right: '0'
     meta_align: left
     theme_color: '#e5e5ef'
+    news_category: ''
     meta: meta
     blog_header:
   - _bookshop_name: home/media-row
@@ -915,7 +948,6 @@ content_blocks:
   - _bookshop_name: home/media-row
     row_alignment: between
   - _bookshop_name: home/media-row-end
-collection_content:
 collection_cover: https://d1sf55qlb7p6hz.cloudfront.net/hypnosis%2B202407-2-6.jpg
 navigation_theme: black
 row_alignment: between
