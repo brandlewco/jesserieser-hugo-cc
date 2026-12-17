@@ -189,7 +189,7 @@ content_blocks:
     title:
     meta: 'The New York Times: This is How America Rebuilds'
     attached_collection: collections/nyttsmc-copy.md
-    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-2.jpg
+    image: https://d1sf55qlb7p6hz.cloudfront.net/jr-tsmc_3x4-3.jpg
     width: '35'
     margin_y: '100'
     margin_left: '10'
@@ -212,12 +212,11 @@ content_blocks:
     attached_collection: collections/guns-pizza.md
     image: https://d1sf55qlb7p6hz.cloudfront.net/202608_gunspizza-11.jpg
     width: '35'
-    margin_y: '100'
+    margin_y: '450'
     margin_left: '0'
-    margin_right: '10'
+    margin_right: '15'
     align_y: start
     color: '#faf2ea'
-    caption: ''
     title_margin_y: '5'
     title_margin_left: '-30'
     title_margin_right: '0'
